@@ -1,0 +1,53 @@
+{
+  "name": "remind-me-app",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Lightweight desktop reminder for anything — meds, appointments, chores — with sticky corner toasts that wait until you act.",
+  "author": "Kyle Shepard",
+  "license": "UNLICENSED",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "make-icon": "node scripts/make-icon.js",
+    "make-app-icon": "node scripts/make-app-icon.js",
+    "dist": "node scripts/make-app-icon.js && electron-builder",
+    "pack": "node scripts/make-app-icon.js && electron-builder --dir",
+    "release": "node scripts/make-app-icon.js && electron-builder --publish always"
+  },
+  "build": {
+    "appId": "com.kyleshepard.remindme",
+    "productName": "Remind Me",
+    "publish": {
+      "provider": "github",
+      "owner": "kyle-shepard",
+      "repo": "remind-me-app"
+    },
+    "directories": {
+      "buildResources": "build",
+      "output": "dist"
+    },
+    "files": [
+      "src/**/*",
+      "config/**/*",
+      "assets/**/*",
+      "package.json"
+    ],
+    "win": {
+      "target": "nsis"
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "runAfterFinish": true,
+      "deleteAppDataOnUninstall": false,
+      "shortcutName": "Remind Me"
+    }
+  },
+  "devDependencies": {
+    "electron": "^42.5.0",
+    "electron-builder": "^26.15.3"
+  },
+  "dependencies": {
+    "electron-updater": "^6.8.9"
+  }
+}

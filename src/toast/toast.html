@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self';" />
+    <link rel="stylesheet" href="toast.css" />
+  </head>
+  <body>
+    <div class="card" id="card">
+      <div class="accent"></div>
+      <div class="content">
+        <div class="row">
+          <span class="pill">🔔</span>
+          <span class="name" id="name">Reminder</span>
+          <span class="time" id="time"></span>
+        </div>
+        <div class="dose" id="dose"></div>
+        <div class="actions">
+          <button class="btn snooze" id="snooze">Snooze 15m</button>
+          <button class="btn taken" id="taken">Done ✓</button>
+        </div>
+      </div>
+    </div>
+    <script src="toast.js"></script>
+  </body>
+</html>

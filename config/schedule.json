@@ -1,0 +1,18 @@
+{
+  "_comment": "Template seed for Remind Me. On first run it is copied into your user-data folder (or migrated from a previous install) and you edit it THERE via the tray menu (Edit schedule). These are placeholder examples — replace them with your own. times are 24h 'HH:MM'; optional days restrict to weekdays (sun..sat); omit days for every day.",
+  "medications": [
+    {
+      "id": "example-morning",
+      "name": "Morning reminder",
+      "times": ["08:00"],
+      "enabled": true
+    },
+    {
+      "id": "example-trash",
+      "name": "Take out the trash",
+      "times": ["20:00"],
+      "days": ["sun"],
+      "enabled": true
+    }
+  ]
+}

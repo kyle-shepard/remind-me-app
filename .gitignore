@@ -1,0 +1,10 @@
+node_modules/
+dist/
+*.log
+# generated app icon (rebuilt by scripts/make-app-icon.js on dist/release)
+build/icon.png
+# local runtime data is stored in the OS userData dir, not here,
+# but ignore these just in case anyone drops them in the repo:
+data/
+*.jsonl
+.DS_Store
